@@ -1,0 +1,8 @@
+counterparty_id,counterparty_name,entity_type,country
+CP_EXISTING,Regular Payees and Employers (aggregated),Mixed,IN
+CP_NEW1,Orion Trading LLP,Company,IN
+CP_FOREIGN1,Gulf Star General Trading FZE,Company,AE
+CP_SUPPLIER,Lion City Components Pte Ltd,Company,SG
+CP_NEW2,Bluewave Advisory Services,Company,IN
+CP_UNKNOWN1,R K Holdings,Company,IN
+CP_UNKNOWN2,Sunrise Ventures,Company,IN

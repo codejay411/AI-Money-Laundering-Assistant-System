@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------
+# Secrets: never commit API keys
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and type checking
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# Generated at runtime (rebuilt automatically)
+# ---------------------------------------------------------------
+# ChromaDB vector index, rebuilt from rag/aml_policy.md on first run
+chroma_db/
+
+# Evaluation results database (fraud_investigation/evals/evaluations.db)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+
+# ---------------------------------------------------------------
+# Logs, OS and editor files
+# ---------------------------------------------------------------
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json

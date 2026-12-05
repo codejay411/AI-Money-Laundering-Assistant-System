@@ -1,0 +1,9 @@
+# Streamlit settings for the AML Investigation Copilot.
+# Run Streamlit from the repository root so this file is picked up.
+
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"              # buttons, sliders, focus rings
+backgroundColor = "#FFFFFF"           # main page
+secondaryBackgroundColor = "#F3F6FA"  # sidebar, expanders, inputs, code blocks
+textColor = "#0F172A"
